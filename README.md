@@ -18,7 +18,7 @@ Copy `.env.example` to `.env` for approved public deployment settings. The norma
 
 ## GitHub Pages preview
 
-The GitHub Actions workflow validates both builds and publishes only the generated `dist-pages/` preview. It uses the `/MakhuzwayoInv/` project path and disables indexing. The normal build still generates `dist/` for the Xneelo web root.
+The GitHub Actions workflow validates both builds and publishes only the generated `dist-pages/` preview. It uses the `/MakhuzwayoV3/` project path and disables indexing. The normal build still generates `dist/` for the Xneelo web root.
 
 ## Files
 

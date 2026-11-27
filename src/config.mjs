@@ -1,7 +1,7 @@
 const env = process.env;
 const pagesPreview = process.argv.includes('--github-pages');
 export const buildTarget = pagesPreview
-  ? { directory: 'dist-pages', basePath: '/MakhuzwayoInv' }
+  ? { directory: 'dist-pages', basePath: '/MakhuzwayoV3' }
   : { directory: 'dist', basePath: '' };
 const origin = env.SITE_ORIGIN ? new URL(env.SITE_ORIGIN) : null;
 if (origin && (origin.protocol !== 'https:' || origin.href !== origin.origin + '/')) {
